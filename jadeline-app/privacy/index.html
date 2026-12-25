@@ -9,8 +9,8 @@
     :root { color-scheme: light; }
     body {
       margin: 0;
-      background: #F7F5F0;
-      color: #1A1A18;
+      background: #F7F5FA;
+      color: #141026;
       font-family: Georgia, "Times New Roman", serif;
       line-height: 1.6;
     }
@@ -20,26 +20,26 @@
       padding: 48px 24px 72px;
     }
     h1 {
-      color: #1F4E43;
+      color: #5B21B6;
       font-weight: 600;
       font-size: 2.1rem;
       line-height: 1.2;
       margin: 0 0 8px;
     }
     h2 {
-      color: #1F4E43;
+      color: #5B21B6;
       font-weight: 600;
       font-size: 1.25rem;
       margin: 32px 0 8px;
     }
     p { margin: 0 0 12px; }
-    .effective { color: #1A1A18; font-style: italic; margin-bottom: 24px; }
+    .effective { color: #141026; font-style: italic; margin-bottom: 24px; }
     .summary {
-      border-left: 4px solid #1F4E43;
+      border-left: 4px solid #5B21B6;
       padding: 8px 16px;
-      background: #EFECE4;
+      background: #FFFFFF;
     }
-    a { color: #1F4E43; }
+    a { color: #5B21B6; }
   </style>
 </head>
 <body>
@@ -48,17 +48,18 @@
     <p class="effective">Effective date: 25 December 2026</p>
 
     <h2>Summary</h2>
-    <p class="summary">Jade Line keeps journal and check-in data on your device. If you choose Apple or Google sign-in, the email address and first name it provides are saved only on your device. An optional daily sky download contains no birth details.</p>
+    <p class="summary">Jade Line keeps journal and check-in data on your device. If you choose Apple or Google sign-in, the email address and first name it provides are saved only on your device. An optional sky download from the public <code>/api/sky</code> endpoint contains no personal data.</p>
 
     <h2>What the app stores on your device</h2>
     <p>Your optional name, birth date and optional birth time and city, daily check-ins (score, emotion, trigger tag, note), breathwork session history and notes, a pinned favorite Reset protocol, journal entries, daily rituals, Year Plan intentions and milestones, daily habits, your theme preference, and, if you choose to sign in, your sign-in provider and the email address it shares. This data is stored in a local database on your phone. We never receive it.</p>
 
     <h2>What we collect</h2>
     <p>Jade Line has no analytics, no advertising, and no tracking. If you choose Sign in with Apple or Google, Apple or Google handles the sign-in and the app saves the email address it shares, and your first name if provided, on your device only. We never receive them. Settings shows this email address, and Export includes it. Journal and check-in data stays on device. Continue privately offline keeps Airplane Mode intact. Calendar access is optional: Jade Line asks for write-only calendar permission only when you tap Add to Calendar, and it does not read existing calendar events.</p>
-    <p>Once a day the app may request a public sky snapshot from a free, keyless astrology endpoint. That request includes no personal data. If the request fails, the app computes the sky locally and continues to work offline.</p>
+    <p>A few times a day the app may request a public sky snapshot from a free, keyless astrology endpoint (<code>GET https://natalchartlab.com/api/sky</code>). That request includes no birth details, journal text, check-in scores, name, email, or other personal data. If the request fails, the app computes the sky locally and continues to work offline.</p>
 
     <h2>Third parties</h2>
-    <p>Jade Line does not share your personal data with any third party. The optional daily sky request asks only for public planetary positions. It uses no AI or machine-learning services. Guidance is generated on your device from built-in content and calculations.</p>
+    <p>Jade Line does not share your personal data with any third party. The optional sky request asks only for public planetary positions. It uses no AI or machine-learning services. Guidance is generated on your device from built-in content and calculations.</p>
+    <p>Birthplace search uses a reduced city extract from GeoNames (<a href="https://www.geonames.org/">https://www.geonames.org/</a>), licensed under CC-BY-4.0. The search runs on your device. No geocoding request is sent.</p>
 
     <h2>Your control</h2>
     <p>Use Settings &rarr; Export to save your data as a JSON or CSV file. Use Settings &rarr; Delete All Data to erase every entry from the app permanently. Deleting the app also removes its data. Because we hold no copy, we cannot recover deleted data. Device-level backups, such as iCloud or Google backup, follow your own phone settings.</p>
